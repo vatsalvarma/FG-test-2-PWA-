@@ -132,53 +132,6 @@ mvn spring-boot:run
 **Backend Environment Variables** (`.env` or `application.yml`):
 
 ```properties
-# Database
-DB_URL=jdbc:mysql://localhost:3306/farmgearconnect
-DB_USERNAME=root
-DB_PASSWORD=your_password
-
-# JWT
-JWT_SECRET=your-secret-key-min-32-characters
-JWT_ACCESS_EXPIRY=3600000
-JWT_REFRESH_EXPIRY=2592000000
-
-# MinIO/S3
-MINIO_ENDPOINT=http://localhost:9000
-MINIO_ACCESS_KEY=minioadmin
-MINIO_SECRET_KEY=minioadmin
-MINIO_BUCKET=farmgearconnect
-
-# Redis
-REDIS_HOST=localhost
-REDIS_PORT=6379
-REDIS_PASSWORD=
-
-# Email (SMTP)
-MAIL_HOST=smtp.gmail.com
-MAIL_PORT=587
-MAIL_USERNAME=your-email@gmail.com
-MAIL_PASSWORD=your-app-password
-
-# SMS (Twilio)
-SMS_ENABLED=false
-SMS_PROVIDER=TWILIO
-TWILIO_ACCOUNT_SID=your-account-sid
-TWILIO_AUTH_TOKEN=your-auth-token
-TWILIO_FROM_NUMBER=+1234567890
-
-# Calling (Exotel)
-CALLING_ENABLED=false
-CALLING_PROVIDER=EXOTEL
-EXOTEL_API_KEY=your-api-key
-EXOTEL_API_TOKEN=your-api-token
-EXOTEL_SID=your-sid
-EXOTEL_VIRTUAL_NUMBER=your-virtual-number
-
-# Payment (Razorpay)
-PAYMENT_ENABLED=false
-PAYMENT_PROVIDER=RAZORPAY
-RAZORPAY_KEY_ID=your-key-id
-RAZORPAY_KEY_SECRET=your-key-secret
 
 # CORS
 CORS_ORIGINS=http://localhost:3000,http://localhost:3001
